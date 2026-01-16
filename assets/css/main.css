@@ -268,12 +268,17 @@ section {
 
 .header .container-fluid,
 .header .container-xl {
-  padding-left: 0;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  width: 100%;
+  max-width: 100%;
+  margin-left: 0;
+  margin-right: 0;
 }
 
 .header .logo {
   margin-left: 0;
-  padding: 8px;
+  padding: 8px 8px 8px 0;
 }
 
 .header .logo img {
