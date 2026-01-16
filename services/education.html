@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>Education - Đào tạo</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="../assets/img/favicon.png" rel="icon">
+  <link href="../assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="../assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="../assets/css/main.css" rel="stylesheet">
+
+  <!-- Load Header Script (load early to prevent FOUC) -->
+  <script src="../assets/js/load-header.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Header will be loaded here by load-header.js -->
+  <!-- Fallback: If script fails, this header will be used -->
+  <div id="header-container">
+    <!-- Fallback header - will be replaced by load-header.js if successful -->
+    <header id="header" class="header d-flex align-items-center">
+      <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+        <a href="../index.html" class="logo d-flex align-items-center">
+          <img src="../assets/img/bimlab-logo.jpg" alt="BIMLab HCMUT" class="img-fluid" style="width: 150px; height: 900px;">
+        </a>
+        <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
+        <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x"></i>
+        <nav id="navbar" class="navbar">
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li class="dropdown"><a href="#"><span>About</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+              <ul>
+                <li><a href="../about/organizational-chart.html">Sơ đồ tổ chức</a></li>
+                <li><a href="../about/vision-mission.html">Tầm nhìn - Sứ mệnh</a></li>
+                <li><a href="../about/core-values.html">Giá trị cốt lõi</a></li>
+                <li><a href="../about/people.html">Con người</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Services</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+              <ul>
+                <li><a href="design-consulting.html">Tư vấn thiết kế</a></li>
+                <li><a href="project-management-consulting.html">Tư vấn quản lý dự án</a></li>
+                <li><a href="bim-consulting.html">Tư vấn BIM</a></li>
+                <li><a href="bim-implementation.html">Triển khai mô hình BIM</a></li>
+                <li><a href="experts-support.html">Experts and Engineers Support</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#" class="active"><span>Education</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+              <ul>
+                <li><a href="education.html">Trang chính</a></li>
+                <li><a href="bim-architecture.html">BIM kiến trúc</a></li>
+                <li><a href="bim-structure.html">BIM kết cấu</a></li>
+                <li><a href="bim-mepf.html">BIM MEPF</a></li>
+                <li><a href="bim-bridge-road.html">BIM cầu đường</a></li>
+                <li><a href="tekla.html">Tekla</a></li>
+                <li><a href="robot-design.html">Thiết kế nhà cao tầng và công nghiệp bằng Robot</a></li>
+                <li><a href="etabs-sap-design.html">Thiết kế nhà cao tầng và công nghiệp Etabs/Sap</a></li>
+                <li><a href="bim-qs.html">BIM QS</a></li>
+                <li><a href="plaxis-geoslope.html">Plaxis/Geoslope</a></li>
+                <li><a href="corporate-bim-training.html">Đào tạo BIM doanh nghiệp</a></li>
+              </ul>
+            </li>
+            <li><a href="../projects.html">Projects</a></li>
+            <li><a href="../careers.html">Careers</a></li>
+            <li><a href="../blog/blog.html">News</a></li>
+            <li><a href="../contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="language-switcher dropdown">
+          <a class="dropdown-toggle" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <img src="../assets/img/flag/vi_flag.png" alt="VI" class="lang-flag-img" id="currentLangFlag">
+            <span class="lang-text" id="currentLangText">VI</span>
+            <i class="bi bi-chevron-down"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+            <li>
+              <a class="dropdown-item active" href="#" data-lang="vi" data-flag="../assets/img/flag/vi_flag.png">
+                <img src="../assets/img/flag/vi_flag.png" alt="VI" class="lang-flag-img">
+                <span>Tiếng Việt</span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="#" data-lang="en" data-flag="../assets/img/flag/en_flag.png">
+                <img src="../assets/img/flag/en_flag.png" alt="EN" class="lang-flag-img">
+                <span>English</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <main id="main">
+
+    <!-- ======= Breadcrumbs ======= -->
+    <div class="breadcrumbs d-flex align-items-center" style="background-image: url('assets/img/breadcrumbs-bg.jpg');">
+      <div class="container position-relative d-flex flex-column align-items-center" data-aos="fade">
+
+        <h2>Đào tạo - Education</h2>
+        <ol>
+          <li><a href="../index.html">Home</a></li>
+          <li>Education</li>
+        </ol>
+
+      </div>
+    </div><!-- End Breadcrumbs -->
+
+    <!-- ======= Education Section ======= -->
+    <section id="education" class="services section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-header">
+          <h2>Các khóa đào tạo BIM & Kỹ thuật xây dựng</h2>
+          <p>Chương trình đào tạo chuyên sâu với giảng viên giàu kinh nghiệm và phương pháp học tập thực tế</p>
+        </div>
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-building"></i>
+              </div>
+              <h3>BIM Kiến trúc</h3>
+              <p>Khóa học BIM Architecture với Revit, từ cơ bản đến nâng cao, xây dựng mô hình kiến trúc chuyên nghiệp.</p>
+              <a href="bim-architecture.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-bezier-curve"></i>
+              </div>
+              <h3>BIM Kết cấu</h3>
+              <p>Đào tạo BIM Structure, tạo mô hình kết cấu chính xác, phối hợp với các chuyên ngành khác.</p>
+              <a href="bim-structure.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-wind"></i>
+              </div>
+              <h3>BIM MEPF</h3>
+              <p>Khóa học BIM MEP/MEPF (Mechanical, Electrical, Plumbing, Fire protection) với Revit MEP.</p>
+              <a href="bim-mepf.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-bridge"></i>
+              </div>
+              <h3>BIM Cầu đường</h3>
+              <p>Đào tạo BIM cho công trình cầu và đường, sử dụng các phần mềm chuyên dụng trong thiết kế hạ tầng.</p>
+              <a href="bim-bridge-road.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-cubes"></i>
+              </div>
+              <h3>Tekla Structures</h3>
+              <p>Khóa học Tekla chuyên sâu cho kết cấu thép, detailing và shop drawing chuyên nghiệp.</p>
+              <a href="tekla.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-calculator"></i>
+              </div>
+              <h3>Robot Structural Analysis</h3>
+              <p>Thiết kế và tính toán kết cấu nhà cao tầng, công nghiệp bằng Robot Structural Analysis.</p>
+              <a href="robot-design.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-square-root-alt"></i>
+              </div>
+              <h3>ETABS/SAP2000</h3>
+              <p>Phân tích và thiết kế kết cấu nhà cao tầng, công nghiệp với ETABS và SAP2000.</p>
+              <a href="etabs-sap-design.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-coins"></i>
+              </div>
+              <h3>BIM QS (Quantity Surveying)</h3>
+              <p>Đào tạo dự toán và tính toán khối lượng từ mô hình BIM, tối ưu quy trình lập dự toán.</p>
+              <a href="bim-qs.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-layer-group"></i>
+              </div>
+              <h3>Plaxis/Geoslope</h3>
+              <p>Phân tích địa kỹ thuật, ổn định mái dốc và nền móng với Plaxis và Geoslope.</p>
+              <a href="plaxis-geoslope.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-users-gear"></i>
+              </div>
+              <h3>Đào tạo BIM Doanh nghiệp</h3>
+              <p>Chương trình đào tạo BIM riêng biệt cho doanh nghiệp, tùy chỉnh theo nhu cầu thực tế.</p>
+              <a href="corporate-bim-training.html" class="readmore stretched-link">Tìm hiểu thêm <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+        <!-- Why Choose Us Section -->
+        <div class="row mt-5" data-aos="fade-up">
+          <div class="col-lg-12">
+            <div class="section-header">
+              <h2>Tại sao chọn chúng tôi?</h2>
+              <p>Ưu điểm của các khóa đào tạo tại BIMLab</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="icon-box text-center">
+              <i class="bi bi-mortarboard-fill" style="font-size: 3rem; color: #154D7C;"></i>
+              <h4>Giảng viên giàu kinh nghiệm</h4>
+              <p>Đội ngũ giảng viên có nhiều năm kinh nghiệm thực tế trong các dự án lớn</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="icon-box text-center">
+              <i class="bi bi-laptop" style="font-size: 3rem; color: #154D7C;"></i>
+              <h4>Học thực hành</h4>
+              <p>70% thời gian thực hành trên dự án thực tế, đảm bảo áp dụng ngay vào công việc</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="icon-box text-center">
+              <i class="bi bi-award-fill" style="font-size: 3rem; color: #154D7C;"></i>
+              <h4>Chứng chỉ uy tín</h4>
+              <p>Cấp chứng chỉ hoàn thành khóa học được công nhận</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="icon-box text-center">
+              <i class="bi bi-people-fill" style="font-size: 3rem; color: #154D7C;"></i>
+              <h4>Hỗ trợ tận tâm</h4>
+              <p>Hỗ trợ học viên trong quá trình học và sau khi tốt nghiệp</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Education Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer" class="footer">
+
+    <div class="footer-content position-relative">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-info">
+              <h3>BIMLab</h3>
+              <p>
+                A108 Adam Street <br>
+                NY 535022, USA<br><br>
+                <strong>Phone:</strong> +1 5589 55488 55<br>
+                <strong>Email:</strong> info@example.com<br>
+              </p>
+              <div class="social-links d-flex mt-3">
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+          </div><!-- End footer info column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Terms of service</a></li>
+              <li><a href="#">Privacy policy</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="#">Web Design</a></li>
+              <li><a href="#">Web Development</a></li>
+              <li><a href="#">Product Management</a></li>
+              <li><a href="#">Marketing</a></li>
+              <li><a href="#">Graphic Design</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Hic solutasetp</h4>
+            <ul>
+              <li><a href="#">Molestiae accusamus iure</a></li>
+              <li><a href="#">Excepturi dignissimos</a></li>
+              <li><a href="#">Suscipit distinctio</a></li>
+              <li><a href="#">Dilecta</a></li>
+              <li><a href="#">Sit quas consectetur</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Nobis illum</h4>
+            <ul>
+              <li><a href="#">Ipsam</a></li>
+              <li><a href="#">Laudantium dolorum</a></li>
+              <li><a href="#">Dinera</a></li>
+              <li><a href="#">Trodelas</a></li>
+              <li><a href="#">Flexo</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal text-center position-relative">
+      <div class="container">
+        <div class="copyright">
+          &copy; Copyright <strong><span>BIMLab</span></strong>. All Rights Reserved
+        </div>
+        <div class="credits">
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a
+            href="https://themewagon.com">ThemeWagon</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+  <!-- End Footer -->
+
+  <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="../assets/vendor/aos/aos.js"></script>
+  <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="../assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="../assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="../assets/js/main.js"></script>
+
+  <!-- Initialize language switcher for fallback header -->
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(function() {
+        const langDropdown = document.getElementById('languageDropdown');
+        if (langDropdown && !langDropdown.dataset.initialized) {
+          const langItems = document.querySelectorAll('.language-switcher .dropdown-item');
+          const currentLangFlag = document.getElementById('currentLangFlag');
+          const currentLangText = document.getElementById('currentLangText');
+          
+          if (langItems.length > 0) {
+            langItems.forEach(item => {
+              item.addEventListener('click', function(e) {
+                e.preventDefault();
+                const lang = this.getAttribute('data-lang');
+                const flagPath = this.getAttribute('data-flag');
+                const text = lang === 'vi' ? 'VI' : 'EN';
+                
+                if (currentLangFlag) currentLangFlag.src = flagPath;
+                if (currentLangText) currentLangText.textContent = text;
+                
+                langItems.forEach(li => li.classList.remove('active'));
+                this.classList.add('active');
+                
+                const dropdown = bootstrap.Dropdown.getInstance(langDropdown);
+                if (dropdown) dropdown.hide();
+                
+                console.log('Language changed to:', lang);
+              });
+            });
+            langDropdown.dataset.initialized = 'true';
+          }
+        }
+      }, 500);
+    });
+  </script>
+
+</body>
+
+</html>

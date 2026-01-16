@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+
+  <title>BIMLab HCMUT</title>
+  <meta content="" name="description">
+  <meta content="" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600;1,700&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/fontawesome-free/css/all.min.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Template Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- Load Header Script (load early to prevent FOUC) -->
+  <script src="assets/js/load-header.js" defer></script>
+
+  <!-- =======================================================
+  * Template Name: BIMLab - v1.3.0
+  * Template URL: https://bootstrapmade.com/upconstruction-bootstrap-construction-website-template/
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body>
+
+  <!-- Header will be loaded here by load-header.js -->
+  <!-- Fallback: If script fails, this header will be used -->
+  <div id="header-container">
+    <!-- Fallback header - will be replaced by load-header.js if successful -->
+    <header id="header" class="header d-flex align-items-center">
+      <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <img src="./assets/img/bimlab-logo.jpg" alt="BIMLab HCMUT" class="img-fluid" style="width: 150px; height: 900px;">
+        </a>
+        <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
+        <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x"></i>
+        <nav id="navbar" class="navbar">
+          <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li class="dropdown"><a href="#"><span>About</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+              <ul>
+                <li><a href="about/organizational-chart.html">Sơ đồ tổ chức</a></li>
+                <li><a href="about/vision-mission.html">Tầm nhìn - Sứ mệnh</a></li>
+                <li><a href="about/core-values.html">Giá trị cốt lõi</a></li>
+                <li><a href="about/people.html">Con người</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Services</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+              <ul>
+                <li><a href="services/design-consulting.html">Tư vấn thiết kế</a></li>
+                <li><a href="services/project-management-consulting.html">Tư vấn quản lý dự án</a></li>
+                <li><a href="services/bim-consulting.html">Tư vấn BIM</a></li>
+                <li><a href="services/bim-implementation.html">Triển khai mô hình BIM</a></li>
+                <li><a href="services/experts-support.html">Experts and Engineers Support</a></li>
+              </ul>
+            </li>
+            <li class="dropdown"><a href="#"><span>Education</span> <i class="bi bi-chevron-down dropdown-indicator"></i></a>
+              <ul>
+                <li><a href="services/education.html">Trang chính</a></li>
+                <li><a href="services/bim-architecture.html">BIM kiến trúc</a></li>
+                <li><a href="services/bim-structure.html">BIM kết cấu</a></li>
+                <li><a href="services/bim-mepf.html">BIM MEPF</a></li>
+                <li><a href="services/bim-bridge-road.html">BIM cầu đường</a></li>
+                <li><a href="services/tekla.html">Tekla</a></li>
+                <li><a href="services/robot-design.html">Thiết kế nhà cao tầng và công nghiệp bằng Robot</a></li>
+                <li><a href="services/etabs-sap-design.html">Thiết kế nhà cao tầng và công nghiệp Etabs/Sap</a></li>
+                <li><a href="services/bim-qs.html">BIM QS</a></li>
+                <li><a href="services/plaxis-geoslope.html">Plaxis/Geoslope</a></li>
+                <li><a href="services/corporate-bim-training.html">Đào tạo BIM doanh nghiệp</a></li>
+              </ul>
+            </li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="blog/blog.html">News</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="language-switcher dropdown">
+          <a class="dropdown-toggle" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <img src="assets/img/flag/vi_flag.png" alt="VI" class="lang-flag-img" id="currentLangFlag">
+            <span class="lang-text" id="currentLangText">VI</span>
+            <i class="bi bi-chevron-down"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
+            <li>
+              <a class="dropdown-item active" href="#" data-lang="vi" data-flag="assets/img/flag/vi_flag.png">
+                <img src="assets/img/flag/vi_flag.png" alt="VI" class="lang-flag-img">
+                <span>Tiếng Việt</span>
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="#" data-lang="en" data-flag="assets/img/flag/en_flag.png">
+                <img src="assets/img/flag/en_flag.png" alt="EN" class="lang-flag-img">
+                <span>English</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- ======= Hero Section ======= -->
+  <section id="hero" class="hero">
+
+    <div class="info d-flex align-items-center">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-6 text-center">
+            <h2 data-aos="fade-down">Welcome to <span>BIMLab</span></h2>
+            <p data-aos="fade-up">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+              incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+              laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <a data-aos="fade-up" data-aos-delay="200" href="#get-started" class="btn-get-started">Get Started</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="hero-carousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+      <div class="carousel-item active" style="background-image: url(assets/img/hero-carousel/hero-carousel-1.jpg)">
+      </div>
+      <div class="carousel-item" style="background-image: url(assets/img/hero-carousel/hero-carousel-2.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(assets/img/hero-carousel/hero-carousel-3.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(assets/img/hero-carousel/hero-carousel-4.jpg)"></div>
+      <div class="carousel-item" style="background-image: url(assets/img/hero-carousel/hero-carousel-5.jpg)"></div>
+
+      <a class="carousel-control-prev" href="#hero-carousel" role="button" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon bi bi-chevron-left" aria-hidden="true"></span>
+      </a>
+
+      <a class="carousel-control-next" href="#hero-carousel" role="button" data-bs-slide="next">
+        <span class="carousel-control-next-icon bi bi-chevron-right" aria-hidden="true"></span>
+      </a>
+
+    </div>
+
+  </section><!-- End Hero Section -->
+
+  <main id="main">
+
+    <!-- ======= Về chúng tôi Section ======= -->
+    <section id="about-us" class="about-us section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-header">
+          <h2>Về chúng tôi</h2>
+          <p>BIMLab HCMUT là đơn vị hàng đầu trong lĩnh vực tư vấn và đào tạo BIM tại Việt Nam</p>
+        </div>
+
+        <div class="row justify-content-between gy-4">
+
+          <div class="col-lg-6 d-flex align-items-center" data-aos="fade-up">
+            <div class="content">
+              <h3>BIMLab HCMUT - Đối tác tin cậy của bạn</h3>
+              <p>BIMLab HCMUT là trung tâm nghiên cứu và phát triển công nghệ Building Information Modeling (BIM) thuộc Đại học Bách Khoa TP.HCM. Chúng tôi chuyên cung cấp các dịch vụ tư vấn, đào tạo và triển khai BIM cho các dự án xây dựng.</p>
+              <p>Với đội ngũ chuyên gia giàu kinh nghiệm và công nghệ tiên tiến, chúng tôi cam kết mang đến những giải pháp BIM hiệu quả nhất, giúp tối ưu hóa quy trình thiết kế, thi công và quản lý dự án.</p>
+              <ul>
+                <li><i class="bi bi-check2-all"></i> Đội ngũ chuyên gia giàu kinh nghiệm</li>
+                <li><i class="bi bi-check2-all"></i> Công nghệ BIM tiên tiến</li>
+                <li><i class="bi bi-check2-all"></i> Dịch vụ tư vấn chuyên nghiệp</li>
+                <li><i class="bi bi-check2-all"></i> Đào tạo bài bản và thực tế</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-5" data-aos="fade" data-aos-delay="100">
+            <div class="img-bg" style="background-image: url(assets/img/about-us.jpg); min-height: 400px; background-size: cover; background-position: center; border-radius: 8px;"></div>
+          </div>
+
+        </div>
+
+      </div>
+    </section><!-- End Về chúng tôi Section -->
+
+    <!-- ======= Dịch vụ Section ======= -->
+    <section id="services" class="services section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-header">
+          <h2>Dịch vụ</h2>
+          <p>Chúng tôi cung cấp các dịch vụ tư vấn và đào tạo BIM chuyên nghiệp, đáp ứng mọi nhu cầu của khách hàng</p>
+        </div>
+
+        <div class="row gy-4">
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item  position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-compass-drafting"></i>
+              </div>
+              <h3>Tư vấn thiết kế</h3>
+              <p>Tư vấn và hỗ trợ thiết kế dự án xây dựng sử dụng công nghệ BIM, đảm bảo tính chính xác và hiệu quả cao.</p>
+              <a href="services/design-consulting.html" class="readmore stretched-link">Xem thêm <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-diagram-project"></i>
+              </div>
+              <h3>Tư vấn quản lý dự án</h3>
+              <p>Hỗ trợ quản lý dự án xây dựng với các công cụ và phương pháp quản lý hiện đại, tối ưu hóa tiến độ và chi phí.</p>
+              <a href="services/project-management-consulting.html" class="readmore stretched-link">Xem thêm <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-cube"></i>
+              </div>
+              <h3>Tư vấn BIM</h3>
+              <p>Tư vấn chiến lược triển khai BIM cho doanh nghiệp, từ lập kế hoạch đến thực hiện và đánh giá hiệu quả.</p>
+              <a href="services/bim-consulting.html" class="readmore stretched-link">Xem thêm <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-gears"></i>
+              </div>
+              <h3>Triển khai mô hình BIM</h3>
+              <p>Triển khai và xây dựng mô hình BIM cho các dự án xây dựng, đảm bảo tính chính xác và đầy đủ thông tin.</p>
+              <a href="services/bim-implementation.html" class="readmore stretched-link">Xem thêm <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-user-tie"></i>
+              </div>
+              <h3>Experts and Engineers Support</h3>
+              <p>Cung cấp đội ngũ chuyên gia và kỹ sư hỗ trợ cho các dự án, đảm bảo chất lượng và tiến độ công việc.</p>
+              <a href="services/experts-support.html" class="readmore stretched-link">Xem thêm <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="service-item position-relative">
+              <div class="icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+              </div>
+              <h3>Đào tạo BIM</h3>
+              <p>Đào tạo chuyên sâu về BIM từ cơ bản đến nâng cao, bao gồm các khóa học về Revit, Tekla, và các công cụ BIM khác.</p>
+              <a href="services/education.html" class="readmore stretched-link">Xem thêm <i
+                  class="bi bi-arrow-right"></i></a>
+            </div>
+          </div><!-- End Service Item -->
+
+        </div>
+
+      </div>
+    </section><!-- End Dịch vụ Section -->
+
+    <!-- ======= Công nghệ Section ======= -->
+    <section id="technology" class="alt-services">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-header">
+          <h2>Công nghệ</h2>
+          <p>Chúng tôi sử dụng các công nghệ BIM tiên tiến nhất để mang lại hiệu quả tối ưu cho dự án của bạn</p>
+        </div>
+
+        <div class="row justify-content-around gy-4">
+          <div class="col-lg-6 img-bg" style="background-image: url(assets/img/technology.jpg);" data-aos="zoom-in"
+            data-aos-delay="100"></div>
+
+          <div class="col-lg-5 d-flex flex-column justify-content-center">
+            <h3>Công nghệ BIM hiện đại</h3>
+            <p>BIMLab HCMUT sử dụng các phần mềm và công nghệ BIM hàng đầu thế giới để đảm bảo chất lượng và hiệu quả cho mọi dự án.</p>
+
+            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="100">
+              <i class="bi bi-box-seam flex-shrink-0"></i>
+              <div>
+                <h4><a href="services/bim-architecture.html" class="stretched-link">Autodesk Revit</a></h4>
+                <p>Phần mềm BIM chuyên nghiệp cho thiết kế kiến trúc, kết cấu và MEPF, được sử dụng rộng rãi trong ngành xây dựng.</p>
+              </div>
+            </div><!-- End Icon Box -->
+
+            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="200">
+              <i class="bi bi-diagram-3 flex-shrink-0"></i>
+              <div>
+                <h4><a href="services/tekla.html" class="stretched-link">Tekla Structures</a></h4>
+                <p>Công cụ BIM mạnh mẽ cho thiết kế và quản lý kết cấu thép, được tin dùng bởi các công ty xây dựng hàng đầu.</p>
+              </div>
+            </div><!-- End Icon Box -->
+
+            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="300">
+              <i class="bi bi-cpu flex-shrink-0"></i>
+              <div>
+                <h4><a href="services/robot-design.html" class="stretched-link">Robot Structural Analysis</a></h4>
+                <p>Phần mềm phân tích kết cấu chuyên nghiệp, tích hợp với các công cụ BIM để tối ưu hóa thiết kế.</p>
+              </div>
+            </div><!-- End Icon Box -->
+
+            <div class="icon-box d-flex position-relative" data-aos="fade-up" data-aos-delay="400">
+              <i class="bi bi-cloud-check flex-shrink-0"></i>
+              <div>
+                <h4><a href="services/bim-implementation.html" class="stretched-link">BIM 360 & Collaboration</a></h4>
+                <p>Nền tảng hợp tác đám mây cho quản lý dự án BIM, giúp các bên liên quan làm việc hiệu quả hơn.</p>
+              </div>
+            </div><!-- End Icon Box -->
+
+          </div>
+        </div>
+
+      </div>
+    </section><!-- End Công nghệ Section -->
+
+    <!-- ======= Our Projects Section ======= -->
+    <section id="projects" class="projects">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-header">
+          <h2>Dự án</h2>
+          <p>Khám phá các dự án BIM tiêu biểu mà chúng tôi đã thực hiện, từ các công trình dân dụng đến các dự án hạ tầng quy mô lớn</p>
+        </div>
+
+        <div class="portfolio-isotope" data-portfolio-filter="*" data-portfolio-layout="masonry"
+          data-portfolio-sort="original-order">
+
+          <ul class="portfolio-flters" data-aos="fade-up" data-aos-delay="100">
+            <li data-filter="*" class="filter-active">All</li>
+            <li data-filter=".filter-remodeling">Remodeling</li>
+            <li data-filter=".filter-construction">Construction</li>
+            <li data-filter=".filter-repairs">Repairs</li>
+            <li data-filter=".filter-design">Design</li>
+          </ul><!-- End Projects Filters -->
+
+          <div class="row gy-4 portfolio-container" data-aos="fade-up" data-aos-delay="200">
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-remodeling">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/remodeling-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Remodeling 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/remodeling-1.jpg" title="Remodeling 1"
+                    data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link"><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-construction">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/construction-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Construction 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/construction-1.jpg" title="Construction 1"
+                    data-gallery="portfolio-gallery-construction" class="glightbox preview-link"><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-repairs">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/repairs-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Repairs 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/repairs-1.jpg" title="Repairs 1" data-gallery="portfolio-gallery-repairs"
+                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-design">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/design-1.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Design 1</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/design-1.jpg" title="Repairs 1" data-gallery="portfolio-gallery-book"
+                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-remodeling">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/remodeling-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Remodeling 2</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/remodeling-2.jpg" title="Remodeling 2"
+                    data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link"><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-construction">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/construction-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Construction 2</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/construction-2.jpg" title="Construction 2"
+                    data-gallery="portfolio-gallery-construction" class="glightbox preview-link"><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-repairs">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/repairs-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Repairs 2</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/repairs-2.jpg" title="Repairs 2" data-gallery="portfolio-gallery-repairs"
+                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-design">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/design-2.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Design 2</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/design-2.jpg" title="Repairs 2" data-gallery="portfolio-gallery-book"
+                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-remodeling">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/remodeling-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Remodeling 3</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/remodeling-3.jpg" title="Remodeling 3"
+                    data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link"><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-construction">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/construction-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Construction 3</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/construction-3.jpg" title="Construction 3"
+                    data-gallery="portfolio-gallery-construction" class="glightbox preview-link"><i
+                      class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-repairs">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/repairs-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Repairs 3</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/repairs-3.jpg" title="Repairs 2" data-gallery="portfolio-gallery-repairs"
+                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+            <div class="col-lg-4 col-md-6 portfolio-item filter-design">
+              <div class="portfolio-content h-100">
+                <img src="assets/img/projects/design-3.jpg" class="img-fluid" alt="">
+                <div class="portfolio-info">
+                  <h4>Design 3</h4>
+                  <p>Lorem ipsum, dolor sit amet consectetur</p>
+                  <a href="assets/img/projects/design-3.jpg" title="Repairs 3" data-gallery="portfolio-gallery-book"
+                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
+                  <a href="project-details.html" title="More Details" class="details-link"><i
+                      class="bi bi-link-45deg"></i></a>
+                </div>
+              </div>
+            </div><!-- End Projects Item -->
+
+          </div><!-- End Projects Container -->
+
+        </div>
+
+      </div>
+    </section><!-- End Our Projects Section -->
+
+    <!-- ======= Đối tác Section ======= -->
+    <section id="partners" class="partners section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-header">
+          <h2>Đối tác</h2>
+          <p>Chúng tôi tự hào được hợp tác với các đối tác uy tín trong ngành xây dựng và công nghệ</p>
+        </div>
+
+        <div class="row gy-4 align-items-center justify-content-center">
+          
+          <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="partner-item d-flex align-items-center justify-content-center">
+              <img src="assets/img/partners/partner-1.png" class="img-fluid" alt="Đối tác 1" style="max-height: 80px; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s;">
+            </div>
+          </div><!-- End Partner Item -->
+
+          <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="partner-item d-flex align-items-center justify-content-center">
+              <img src="assets/img/partners/partner-2.png" class="img-fluid" alt="Đối tác 2" style="max-height: 80px; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s;">
+            </div>
+          </div><!-- End Partner Item -->
+
+          <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="partner-item d-flex align-items-center justify-content-center">
+              <img src="assets/img/partners/partner-3.png" class="img-fluid" alt="Đối tác 3" style="max-height: 80px; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s;">
+            </div>
+          </div><!-- End Partner Item -->
+
+          <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="partner-item d-flex align-items-center justify-content-center">
+              <img src="assets/img/partners/partner-4.png" class="img-fluid" alt="Đối tác 4" style="max-height: 80px; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s;">
+            </div>
+          </div><!-- End Partner Item -->
+
+          <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="500">
+            <div class="partner-item d-flex align-items-center justify-content-center">
+              <img src="assets/img/partners/partner-5.png" class="img-fluid" alt="Đối tác 5" style="max-height: 80px; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s;">
+            </div>
+          </div><!-- End Partner Item -->
+
+          <div class="col-lg-3 col-md-4 col-6" data-aos="fade-up" data-aos-delay="600">
+            <div class="partner-item d-flex align-items-center justify-content-center">
+              <img src="assets/img/partners/partner-6.png" class="img-fluid" alt="Đối tác 6" style="max-height: 80px; filter: grayscale(100%); opacity: 0.7; transition: all 0.3s;">
+            </div>
+          </div><!-- End Partner Item -->
+
+        </div>
+
+      </div>
+    </section><!-- End Đối tác Section -->
+
+    <!-- ======= Recent Blog Posts Section ======= -->
+    <section id="recent-blog-posts" class="recent-blog-posts">
+      <div class="container" data-aos="fade-up"">
+
+    
+    
+      <div class="section-header">
+        <h2>Tin tức</h2>
+        <p>Cập nhật những tin tức mới nhất về công nghệ BIM, các dự án và sự kiện của BIMLab HCMUT</p>
+      </div>
+
+      <div class="row gy-5">
+
+        <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="post-item position-relative h-100">
+
+            <div class="post-img position-relative overflow-hidden">
+              <img src="assets/img/blog/blog-1.jpg" class="img-fluid" alt="">
+              <span class="post-date">December 12</span>
+            </div>
+
+            <div class="post-content d-flex flex-column">
+
+              <h3 class="post-title">Eum ad dolor et. Autem aut fugiat debitis</h3>
+
+              <div class="meta d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-person"></i> <span class="ps-2">Julia Parker</span>
+                </div>
+                <span class="px-3 text-black-50">/</span>
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-folder2"></i> <span class="ps-2">Politics</span>
+                </div>
+              </div>
+
+              <hr>
+
+              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i
+                  class="bi bi-arrow-right"></i></a>
+
+            </div>
+
+          </div>
+        </div><!-- End post item -->
+
+        <div class="col-xl-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="post-item position-relative h-100">
+
+            <div class="post-img position-relative overflow-hidden">
+              <img src="assets/img/blog/blog-2.jpg" class="img-fluid" alt="">
+              <span class="post-date">July 17</span>
+            </div>
+
+            <div class="post-content d-flex flex-column">
+
+              <h3 class="post-title">Et repellendus molestiae qui est sed omnis</h3>
+
+              <div class="meta d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-person"></i> <span class="ps-2">Mario Douglas</span>
+                </div>
+                <span class="px-3 text-black-50">/</span>
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-folder2"></i> <span class="ps-2">Sports</span>
+                </div>
+              </div>
+
+              <hr>
+
+              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i
+                  class="bi bi-arrow-right"></i></a>
+
+            </div>
+
+          </div>
+        </div><!-- End post item -->
+
+        <div class="col-xl-4 col-md-6">
+          <div class="post-item position-relative h-100" data-aos="fade-up" data-aos-delay="300">
+
+            <div class="post-img position-relative overflow-hidden">
+              <img src="assets/img/blog/blog-3.jpg" class="img-fluid" alt="">
+              <span class="post-date">September 05</span>
+            </div>
+
+            <div class="post-content d-flex flex-column">
+
+              <h3 class="post-title">Quia assumenda est et veritati tirana ploder</h3>
+
+              <div class="meta d-flex align-items-center">
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-person"></i> <span class="ps-2">Lisa Hunter</span>
+                </div>
+                <span class="px-3 text-black-50">/</span>
+                <div class="d-flex align-items-center">
+                  <i class="bi bi-folder2"></i> <span class="ps-2">Economics</span>
+                </div>
+              </div>
+
+              <hr>
+
+              <a href="blog-details.html" class="readmore stretched-link"><span>Read More</span><i
+                  class="bi bi-arrow-right"></i></a>
+
+            </div>
+
+          </div>
+        </div><!-- End post item -->
+
+      </div>
+
+      </div>
+    </section>
+    <!-- End Recent Blog Posts Section -->
+
+  </main><!-- End #main -->
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer" class="footer">
+
+    <div class="footer-content position-relative">
+      <div class="container">
+        <div class="row">
+
+          <div class="col-lg-4 col-md-6">
+            <div class="footer-info">
+              <h3>BIMLab</h3>
+              <p>
+                A108 Adam Street <br>
+                NY 535022, USA<br><br>
+                <strong>Phone:</strong> +1 5589 55488 55<br>
+                <strong>Email:</strong> info@example.com<br>
+              </p>
+              <div class="social-links d-flex mt-3">
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-linkedin"></i></a>
+              </div>
+            </div>
+          </div><!-- End footer info column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Useful Links</h4>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About us</a></li>
+              <li><a href="#">Services</a></li>
+              <li><a href="#">Terms of service</a></li>
+              <li><a href="#">Privacy policy</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Our Services</h4>
+            <ul>
+              <li><a href="#">Web Design</a></li>
+              <li><a href="#">Web Development</a></li>
+              <li><a href="#">Product Management</a></li>
+              <li><a href="#">Marketing</a></li>
+              <li><a href="#">Graphic Design</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Hic solutasetp</h4>
+            <ul>
+              <li><a href="#">Molestiae accusamus iure</a></li>
+              <li><a href="#">Excepturi dignissimos</a></li>
+              <li><a href="#">Suscipit distinctio</a></li>
+              <li><a href="#">Dilecta</a></li>
+              <li><a href="#">Sit quas consectetur</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Nobis illum</h4>
+            <ul>
+              <li><a href="#">Ipsam</a></li>
+              <li><a href="#">Laudantium dolorum</a></li>
+              <li><a href="#">Dinera</a></li>
+              <li><a href="#">Trodelas</a></li>
+              <li><a href="#">Flexo</a></li>
+            </ul>
+          </div><!-- End footer links column-->
+
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-legal text-center position-relative">
+      <div class="container">
+        <div class="copyright">
+          &copy; Copyright <strong><span>BIMLab</span></strong>. All Rights Reserved
+        </div>
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/upconstruction-bootstrap-construction-website-template/ -->
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a
+            href="https://themewagon.com">ThemeWagon</a>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+  <!-- End Footer -->
+
+  <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+
+  <!-- Template Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+  <!-- Initialize language switcher for fallback header -->
+  <script>
+    // Only run if header was loaded from fallback (not replaced by load-header.js)
+    document.addEventListener('DOMContentLoaded', function() {
+      setTimeout(function() {
+        const langDropdown = document.getElementById('languageDropdown');
+        if (langDropdown && !langDropdown.dataset.initialized) {
+          const langItems = document.querySelectorAll('.language-switcher .dropdown-item');
+          const currentLangFlag = document.getElementById('currentLangFlag');
+          const currentLangText = document.getElementById('currentLangText');
+          
+          if (langItems.length > 0) {
+            langItems.forEach(item => {
+              item.addEventListener('click', function(e) {
+                e.preventDefault();
+                const lang = this.getAttribute('data-lang');
+                const flagPath = this.getAttribute('data-flag');
+                const text = lang === 'vi' ? 'VI' : 'EN';
+                
+                if (currentLangFlag) currentLangFlag.src = flagPath;
+                if (currentLangText) currentLangText.textContent = text;
+                
+                langItems.forEach(li => li.classList.remove('active'));
+                this.classList.add('active');
+                
+                const dropdown = bootstrap.Dropdown.getInstance(langDropdown);
+                if (dropdown) dropdown.hide();
+                
+                console.log('Language changed to:', lang);
+              });
+            });
+            langDropdown.dataset.initialized = 'true';
+          }
+        }
+      }, 500);
+    });
+  </script>
+
+</body>
+
+</html>
