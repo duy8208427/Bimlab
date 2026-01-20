@@ -41,90 +41,7 @@
 
 <body>
 
-  <!-- ======= Header ======= -->
-  <header id="header" class="header d-flex align-items-center">
-    <div class="container-fluid container-xl d-flex align-items-center justify-content-between">
-
-      <a href="index.html" class="logo d-flex align-items-center">
-        <!-- Uncomment the line below if you also wish to use an image logo -->
-        <!-- <img src="assets/img/logo.png" alt=""> -->
-        <!-- <h1>BIMLab<span>.</span></h1> -->
-        
-        <img src="./assets/img/bimlab-logo.jpg" alt="BIMLab HCMUT" class="img-fluid" style="width: 150px; height: 900px;">
-      </a>
-
-      <i class="mobile-nav-toggle mobile-nav-show bi bi-list"></i>
-      <i class="mobile-nav-toggle mobile-nav-hide d-none bi bi-x"></i>
-      <nav id="navbar" class="navbar">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li class="dropdown"><a href="#"><span>About</span> <i
-                class="bi bi-chevron-down dropdown-indicator"></i></a>
-            <ul>
-              <li><a href="about/organizational-chart.html">Sơ đồ tổ chức</a></li>
-              <li><a href="about/vision-mission.html">Tầm nhìn - Sứ mệnh</a></li>
-              <li><a href="about/core-values.html">Giá trị cốt lõi</a></li>
-              <li><a href="about/people.html">Con người</a></li>
-            </ul>
-          </li>
-          <li class="dropdown"><a href="#"><span>Services</span> <i
-                class="bi bi-chevron-down dropdown-indicator"></i></a>
-            <ul>
-              <li><a href="services/design-consulting.html">Tư vấn thiết kế</a></li>
-              <li><a href="services/project-management-consulting.html">Tư vấn quản lý dự án</a></li>
-              <li><a href="services/bim-consulting.html">Tư vấn BIM</a></li>
-              <li><a href="services/bim-implementation.html">Triển khai mô hình BIM</a></li>
-              <li><a href="services/experts-support.html">Experts and Engineers Support</a></li>
-            </ul>
-          </li>
-          <li class="dropdown"><a href="#"><span>Education</span> <i
-                class="bi bi-chevron-down dropdown-indicator"></i></a>
-            <ul>
-              <li><a href="services/education.html">Trang chính</a></li>
-              <li><a href="services/bim-architecture.html">BIM kiến trúc</a></li>
-              <li><a href="services/bim-structure.html">BIM kết cấu</a></li>
-              <li><a href="services/bim-mepf.html">BIM MEPF</a></li>
-              <li><a href="services/bim-bridge-road.html">BIM cầu đường</a></li>
-              <li><a href="services/tekla.html">Tekla</a></li>
-              <li><a href="services/robot-design.html">Thiết kế nhà cao tầng và công nghiệp bằng Robot</a></li>
-              <li><a href="services/etabs-sap-design.html">Thiết kế nhà cao tầng và công nghiệp Etabs/Sap</a></li>
-              <li><a href="services/bim-qs.html">BIM QS</a></li>
-              <li><a href="services/plaxis-geoslope.html">Plaxis/Geoslope</a></li>
-              <li><a href="services/corporate-bim-training.html">Đào tạo BIM doanh nghiệp</a></li>
-            </ul>
-          </li>
-          <li><a href="projects.html" class="active">Projects</a></li>
-          <li><a href="careers.html">Careers</a></li>
-          <li><a href="blog/blog.html">News</a></li>
-          <li><a href="contact.html">Contact</a></li>
-        </ul>
-      </nav><!-- .navbar -->
-
-      <!-- Language Switcher -->
-      <div class="language-switcher dropdown">
-        <a class="dropdown-toggle" href="#" role="button" id="languageDropdown" data-bs-toggle="dropdown" aria-expanded="false">
-          <img src="assets/img/flag/vi_flag.png" alt="VI" class="lang-flag-img" id="currentLangFlag">
-          <span class="lang-text" id="currentLangText">VI</span>
-          <i class="bi bi-chevron-down"></i>
-        </a>
-        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="languageDropdown">
-          <li>
-            <a class="dropdown-item active" href="#" data-lang="vi" data-flag="assets/img/flag/vi_flag.png">
-              <img src="assets/img/flag/vi_flag.png" alt="VI" class="lang-flag-img">
-              <span>Tiếng Việt</span>
-            </a>
-          </li>
-          <li>
-            <a class="dropdown-item" href="#" data-lang="en" data-flag="assets/img/flag/en_flag.png">
-              <img src="assets/img/flag/en_flag.png" alt="EN" class="lang-flag-img">
-              <span>English</span>
-            </a>
-          </li>
-        </ul>
-      </div>
-
-    </div>
-  </header><!-- End Header -->
+  <?php include 'assets/includes/header.php'; ?>
 
   <main id="main">
 
@@ -156,183 +73,130 @@
             <li data-filter=".filter-design">Design</li>
           </ul><!-- End Projects Filters -->
 
+          <?php
+          // Define all projects
+          $projects = [
+            ['title' => 'Remodeling 1', 'category' => 'filter-remodeling', 'image' => 'assets/img/projects/remodeling-1.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-remodeling'],
+            ['title' => 'Construction 1', 'category' => 'filter-construction', 'image' => 'assets/img/projects/construction-1.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-construction'],
+            ['title' => 'Repairs 1', 'category' => 'filter-repairs', 'image' => 'assets/img/projects/repairs-1.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-repairs'],
+            ['title' => 'Design 1', 'category' => 'filter-design', 'image' => 'assets/img/projects/design-1.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-book'],
+            ['title' => 'Remodeling 2', 'category' => 'filter-remodeling', 'image' => 'assets/img/projects/remodeling-2.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-remodeling'],
+            ['title' => 'Construction 2', 'category' => 'filter-construction', 'image' => 'assets/img/projects/construction-2.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-construction'],
+            ['title' => 'Repairs 2', 'category' => 'filter-repairs', 'image' => 'assets/img/projects/repairs-2.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-repairs'],
+            ['title' => 'Design 2', 'category' => 'filter-design', 'image' => 'assets/img/projects/design-2.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-book'],
+            ['title' => 'Remodeling 3', 'category' => 'filter-remodeling', 'image' => 'assets/img/projects/remodeling-3.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-remodeling'],
+            ['title' => 'Construction 3', 'category' => 'filter-construction', 'image' => 'assets/img/projects/construction-3.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-construction'],
+            ['title' => 'Repairs 3', 'category' => 'filter-repairs', 'image' => 'assets/img/projects/repairs-3.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-repairs'],
+            ['title' => 'Design 3', 'category' => 'filter-design', 'image' => 'assets/img/projects/design-3.jpg', 'description' => 'Lorem ipsum, dolor sit amet consectetur', 'gallery' => 'portfolio-gallery-book'],
+          ];
+
+          // Pagination settings
+          $itemsPerPage = 9;
+          $totalItems = count($projects);
+          $totalPages = ceil($totalItems / $itemsPerPage);
+          
+          // Get current page from URL
+          $currentPage = isset($_GET['page']) ? max(1, min($totalPages, intval($_GET['page']))) : 1;
+          
+          // Calculate offset
+          $offset = ($currentPage - 1) * $itemsPerPage;
+          
+          // Get projects for current page
+          $currentPageProjects = array_slice($projects, $offset, $itemsPerPage);
+          ?>
+
           <div class="row gy-4 portfolio-container" data-aos="fade-up" data-aos-delay="200">
 
-            <div class="col-lg-4 col-md-6 portfolio-item filter-remodeling">
+            <?php foreach ($currentPageProjects as $project): ?>
+            <div class="col-lg-4 col-md-6 portfolio-item <?php echo $project['category']; ?>">
               <div class="portfolio-content h-100">
-                <img src="assets/img/projects/remodeling-1.jpg" class="img-fluid" alt="">
+                <img src="<?php echo $project['image']; ?>" class="img-fluid" alt="">
                 <div class="portfolio-info">
-                  <h4>Remodeling 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/remodeling-1.jpg" title="Remodeling 1"
-                    data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link"><i
+                  <h4><?php echo htmlspecialchars($project['title']); ?></h4>
+                  <p><?php echo htmlspecialchars($project['description']); ?></p>
+                  <a href="<?php echo $project['image']; ?>" title="<?php echo htmlspecialchars($project['title']); ?>"
+                    data-gallery="<?php echo $project['gallery']; ?>" class="glightbox preview-link"><i
                       class="bi bi-zoom-in"></i></a>
                   <a href="project-details.html" title="More Details" class="details-link"><i
                       class="bi bi-link-45deg"></i></a>
                 </div>
               </div>
             </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-construction">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/construction-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Construction 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/construction-1.jpg" title="Construction 1"
-                    data-gallery="portfolio-gallery-construction" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-repairs">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/repairs-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Repairs 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/repairs-1.jpg" title="Repairs 1" data-gallery="portfolio-gallery-repairs"
-                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-design">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/design-1.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Design 1</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/design-1.jpg" title="Repairs 1" data-gallery="portfolio-gallery-book"
-                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-remodeling">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/remodeling-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Remodeling 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/remodeling-2.jpg" title="Remodeling 2"
-                    data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-construction">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/construction-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Construction 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/construction-2.jpg" title="Construction 2"
-                    data-gallery="portfolio-gallery-construction" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-repairs">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/repairs-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Repairs 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/repairs-2.jpg" title="Repairs 2" data-gallery="portfolio-gallery-repairs"
-                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-design">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/design-2.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Design 2</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/design-2.jpg" title="Repairs 2" data-gallery="portfolio-gallery-book"
-                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-remodeling">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/remodeling-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Remodeling 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/remodeling-3.jpg" title="Remodeling 3"
-                    data-gallery="portfolio-gallery-remodeling" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-construction">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/construction-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Construction 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/construction-3.jpg" title="Construction 3"
-                    data-gallery="portfolio-gallery-construction" class="glightbox preview-link"><i
-                      class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-repairs">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/repairs-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Repairs 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/repairs-3.jpg" title="Repairs 2" data-gallery="portfolio-gallery-repairs"
-                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
-
-            <div class="col-lg-4 col-md-6 portfolio-item filter-design">
-              <div class="portfolio-content h-100">
-                <img src="assets/img/projects/design-3.jpg" class="img-fluid" alt="">
-                <div class="portfolio-info">
-                  <h4>Design 3</h4>
-                  <p>Lorem ipsum, dolor sit amet consectetur</p>
-                  <a href="assets/img/projects/design-3.jpg" title="Repairs 3" data-gallery="portfolio-gallery-book"
-                    class="glightbox preview-link"><i class="bi bi-zoom-in"></i></a>
-                  <a href="project-details.html" title="More Details" class="details-link"><i
-                      class="bi bi-link-45deg"></i></a>
-                </div>
-              </div>
-            </div><!-- End Projects Item -->
+            <?php endforeach; ?>
 
           </div><!-- End Projects Container -->
+
+          <?php if ($totalPages > 1): ?>
+          <!-- Pagination -->
+          <div class="pagination-wrapper mt-5" id="pagination-wrapper" data-aos="fade-up" data-aos-delay="300">
+            <nav aria-label="Projects pagination">
+              <ul class="pagination justify-content-center">
+                <!-- Previous button -->
+                <?php if ($currentPage > 1): ?>
+                <li class="page-item">
+                  <a class="page-link" href="?page=<?php echo $currentPage - 1; ?>" aria-label="Previous">
+                    <span aria-hidden="true">&laquo;</span>
+                  </a>
+                </li>
+                <?php else: ?>
+                <li class="page-item disabled">
+                  <span class="page-link" aria-label="Previous">
+                    <span aria-hidden="true">&laquo;</span>
+                  </span>
+                </li>
+                <?php endif; ?>
+
+                <!-- Page numbers -->
+                <?php
+                $startPage = max(1, $currentPage - 2);
+                $endPage = min($totalPages, $currentPage + 2);
+                
+                if ($startPage > 1): ?>
+                <li class="page-item">
+                  <a class="page-link" href="?page=1">1</a>
+                </li>
+                <?php if ($startPage > 2): ?>
+                <li class="page-item disabled">
+                  <span class="page-link">...</span>
+                </li>
+                <?php endif; ?>
+                <?php endif; ?>
+
+                <?php for ($i = $startPage; $i <= $endPage; $i++): ?>
+                <li class="page-item <?php echo $i == $currentPage ? 'active' : ''; ?>">
+                  <a class="page-link" href="?page=<?php echo $i; ?>"><?php echo $i; ?></a>
+                </li>
+                <?php endfor; ?>
+
+                <?php if ($endPage < $totalPages): ?>
+                <?php if ($endPage < $totalPages - 1): ?>
+                <li class="page-item disabled">
+                  <span class="page-link">...</span>
+                </li>
+                <?php endif; ?>
+                <li class="page-item">
+                  <a class="page-link" href="?page=<?php echo $totalPages; ?>"><?php echo $totalPages; ?></a>
+                </li>
+                <?php endif; ?>
+
+                <!-- Next button -->
+                <?php if ($currentPage < $totalPages): ?>
+                <li class="page-item">
+                  <a class="page-link" href="?page=<?php echo $currentPage + 1; ?>" aria-label="Next">
+                    <span aria-hidden="true">&raquo;</span>
+                  </a>
+                </li>
+                <?php else: ?>
+                <li class="page-item disabled">
+                  <span class="page-link" aria-label="Next">
+                    <span aria-hidden="true">&raquo;</span>
+                  </span>
+                </li>
+                <?php endif; ?>
+              </ul>
+            </nav>
+          </div><!-- End Pagination -->
+          <?php endif; ?>
 
         </div>
 
@@ -341,102 +205,7 @@
 
   </main><!-- End #main -->
 
-  <!-- ======= Footer ======= -->
-  <footer id="footer" class="footer">
-
-    <div class="footer-content position-relative">
-      <div class="container">
-        <div class="row">
-
-          <div class="col-lg-4 col-md-6">
-            <div class="footer-info">
-              <h3>BIMLab</h3>
-              <p>
-                A108 Adam Street <br>
-                NY 535022, USA<br><br>
-                <strong>Phone:</strong> +1 5589 55488 55<br>
-                <strong>Email:</strong> info@example.com<br>
-              </p>
-              <div class="social-links d-flex mt-3">
-                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-twitter"></i></a>
-                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-facebook"></i></a>
-                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-instagram"></i></a>
-                <a href="#" class="d-flex align-items-center justify-content-center"><i class="bi bi-linkedin"></i></a>
-              </div>
-            </div>
-          </div><!-- End footer info column-->
-
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Useful Links</h4>
-            <ul>
-              <li><a href="#">Home</a></li>
-              <li><a href="#">About us</a></li>
-              <li><a href="#">Services</a></li>
-              <li><a href="#">Terms of service</a></li>
-              <li><a href="#">Privacy policy</a></li>
-            </ul>
-          </div><!-- End footer links column-->
-
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Our Services</h4>
-            <ul>
-              <li><a href="#">Web Design</a></li>
-              <li><a href="#">Web Development</a></li>
-              <li><a href="#">Product Management</a></li>
-              <li><a href="#">Marketing</a></li>
-              <li><a href="#">Graphic Design</a></li>
-            </ul>
-          </div><!-- End footer links column-->
-
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Hic solutasetp</h4>
-            <ul>
-              <li><a href="#">Molestiae accusamus iure</a></li>
-              <li><a href="#">Excepturi dignissimos</a></li>
-              <li><a href="#">Suscipit distinctio</a></li>
-              <li><a href="#">Dilecta</a></li>
-              <li><a href="#">Sit quas consectetur</a></li>
-            </ul>
-          </div><!-- End footer links column-->
-
-          <div class="col-lg-2 col-md-3 footer-links">
-            <h4>Nobis illum</h4>
-            <ul>
-              <li><a href="#">Ipsam</a></li>
-              <li><a href="#">Laudantium dolorum</a></li>
-              <li><a href="#">Dinera</a></li>
-              <li><a href="#">Trodelas</a></li>
-              <li><a href="#">Flexo</a></li>
-            </ul>
-          </div><!-- End footer links column-->
-
-        </div>
-      </div>
-    </div>
-
-    <div class="footer-legal text-center position-relative">
-      <div class="container">
-        <div class="copyright">
-          &copy; Copyright <strong><span>BIMLab</span></strong>. All Rights Reserved
-        </div>
-        <div class="credits">
-          <!-- All the links in the footer should remain intact. -->
-          <!-- You can delete the links only if you purchased the pro version. -->
-          <!-- Licensing information: https://bootstrapmade.com/license/ -->
-          <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/upconstruction-bootstrap-construction-website-template/ -->
-          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> Distributed by <a
-            href="https://themewagon.com">ThemeWagon</a>
-        </div>
-      </div>
-    </div>
-
-  </footer>
-  <!-- End Footer -->
-
-  <a href="#" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
-
-  <div id="preloader"></div>
+  <?php include 'assets/includes/footer.php'; ?>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
@@ -482,6 +251,36 @@
             console.log('Language changed to:', lang);
           });
         });
+      }
+
+      // Hide pagination when filter is active (not "All")
+      const portfolioFilters = document.querySelectorAll('.portfolio-flters li');
+      const paginationWrapper = document.getElementById('pagination-wrapper');
+      
+      if (portfolioFilters.length > 0 && paginationWrapper) {
+        // Function to check and toggle pagination visibility
+        function togglePaginationVisibility() {
+          const activeFilter = document.querySelector('.portfolio-flters .filter-active');
+          const isAllFilter = activeFilter && activeFilter.getAttribute('data-filter') === '*';
+          
+          // Hide pagination if filter is not "All"
+          if (!isAllFilter) {
+            paginationWrapper.style.display = 'none';
+          } else {
+            paginationWrapper.style.display = 'block';
+          }
+        }
+
+        // Listen for filter clicks
+        portfolioFilters.forEach(filter => {
+          filter.addEventListener('click', function() {
+            // Wait for isotope to finish filtering
+            setTimeout(togglePaginationVisibility, 100);
+          });
+        });
+
+        // Check initial state
+        togglePaginationVisibility();
       }
     });
   </script>

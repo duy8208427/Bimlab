@@ -1,0 +1,78 @@
+{
+  "vi": {
+    "nav": {
+      "home": "Trang chủ",
+      "about": "Về chúng tôi",
+      "services": "Dịch vụ",
+      "education": "Đào tạo",
+      "projects": "Dự án",
+      "careers": "Tuyển dụng",
+      "news": "Tin tức",
+      "contact": "Liên hệ"
+    },
+    "nav_about": {
+      "organizational_chart": "Sơ đồ tổ chức",
+      "vision_mission": "Tầm nhìn - Sứ mệnh",
+      "core_values": "Giá trị cốt lõi",
+      "people": "Con người"
+    },
+    "nav_services": {
+      "design_consulting": "Tư vấn thiết kế",
+      "project_management_consulting": "Tư vấn quản lý dự án",
+      "bim_consulting": "Tư vấn BIM",
+      "bim_implementation": "Triển khai mô hình BIM",
+      "experts_support": "Hỗ trợ chuyên gia và kỹ sư"
+    },
+    "nav_education": {
+      "main_page": "Trang chính",
+      "bim_architecture": "BIM kiến trúc",
+      "bim_structure": "BIM kết cấu",
+      "bim_mepf": "BIM MEPF",
+      "bim_bridge_road": "BIM cầu đường",
+      "tekla": "Tekla",
+      "robot_design": "Thiết kế nhà cao tầng và công nghiệp bằng Robot",
+      "etabs_sap_design": "Thiết kế nhà cao tầng và công nghiệp Etabs/Sap",
+      "bim_qs": "BIM QS",
+      "plaxis_geoslope": "Plaxis/Geoslope",
+      "corporate_bim_training": "Đào tạo BIM doanh nghiệp"
+    }
+  },
+  "en": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "services": "Services",
+      "education": "Education",
+      "projects": "Projects",
+      "careers": "Careers",
+      "news": "News",
+      "contact": "Contact"
+    },
+    "nav_about": {
+      "organizational_chart": "Organizational Chart",
+      "vision_mission": "Vision - Mission",
+      "core_values": "Core Values",
+      "people": "People"
+    },
+    "nav_services": {
+      "design_consulting": "Design Consulting",
+      "project_management_consulting": "Project Management Consulting",
+      "bim_consulting": "BIM Consulting",
+      "bim_implementation": "BIM Implementation",
+      "experts_support": "Experts and Engineers Support"
+    },
+    "nav_education": {
+      "main_page": "Main Page",
+      "bim_architecture": "BIM Architecture",
+      "bim_structure": "BIM Structure",
+      "bim_mepf": "BIM MEPF",
+      "bim_bridge_road": "BIM for Bridge and Road",
+      "tekla": "Tekla",
+      "robot_design": "High-rise and Industrial Building Design with Robot",
+      "etabs_sap_design": "High-rise and Industrial Building Design with Etabs/Sap",
+      "bim_qs": "BIM QS",
+      "plaxis_geoslope": "Plaxis/Geoslope",
+      "corporate_bim_training": "Corporate BIM Training"
+    }
+  }
+}
